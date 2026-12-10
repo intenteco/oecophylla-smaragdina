@@ -1,0 +1,21 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/oecophylla-smaragdina> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Oecophylla smaragdina" ;
+    dwc:vernacularName "Green tree weaver ant" ;
+    dwc:family "Formicidae" ;
+    dwc:order "Hymenoptera" ;
+    ecopunk:adultBodyLengthM "0.008"^^xsd:double ;
+    ecopunk:adultMassKg "1e-05"^^xsd:double ;
+    ecopunk:bodyPlan "hexapod" ;
+    ecopunk:note "slender emerald worker with a long petiole and long legs. Dimensions are published handbook midpoints for rigging, not a survey of a private site. Observation is non-violent." .
+
+<https://ecopunk.org/entity/taxa/oecophylla-smaragdina> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#trigger_buzz_pollination> ,
+    <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#trigger_myrmecochory_seed_carry> ,
+    <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#trigger_eucalypt_canopy_alighting> ,
+    <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#trigger_nonviolent_alert_retreat> .
+<https://ecopunk.org/entity/taxa/oecophylla-smaragdina> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#socket_tarsus_ground> ,
+    <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#socket_mandible_carry> ,
+    <https://ecopunk.org/entity/taxa/oecophylla-smaragdina#socket_perch> .
